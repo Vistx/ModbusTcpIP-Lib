@@ -180,6 +180,8 @@ namespace ModdusTCP
                 status_label.Text = "Conected";
                 button3.Enabled = false;
                 panel1.Enabled = true;
+                _disconnect.Enabled = true;
+
 
 
             }
