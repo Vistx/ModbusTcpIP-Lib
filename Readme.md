@@ -11,13 +11,11 @@ This repository contains projects and libraries for Modbus TCP/IP communication,
   STM32CubeIDE project for the STM32F401RE Nucleo board.
 
 - **lib/**  
-  Shared libraries and code for Modbus TCP/IP functionality.
+  Shared libraries and code for Modbus TCP/IP functionality. .c/.h files for yor Inc and src folders respectfuly
 
 - **VisualStudioTester/ModdusTCP/**  
   C# Visual Studio project for testing Modbus TCP/IP communication on a PC.
 
-- **.metadata/**  
-  Eclipse/STM32CubeIDE workspace metadata (ignored by Git).
 
 ## Build Instructions
 
